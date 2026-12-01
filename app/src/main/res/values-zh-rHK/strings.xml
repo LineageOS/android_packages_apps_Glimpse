@@ -4,18 +4,28 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="app_name">相簿</string>
     <string name="app_permissions_toast">使用者未授予權限。</string>
+    <string name="categories_title">類別</string>
     <string name="album_favorites">我的最愛</string>
     <string name="album_trash">垃圾桶</string>
     <string name="album_reels">Reels</string>
     <string name="album_photos">相片</string>
+    <string name="album_videos">影片</string>
+    <plurals name="delete_file_forever_confirm_message">
+        <item quantity="other">您確定要永久刪除 %d 個檔案嗎？</item>
+    </plurals>
     <string name="media_info_unknown">未知</string>
     <string name="media_info_add_description_hint">新增描述</string>
     <string name="media_info_location_loading_placeholder">正在載入…</string>
     <string name="file_action_add_to_favorites">加入我的最愛</string>
+    <string name="file_action_delete_forever">永久刪除</string>
     <string name="file_action_edit">編輯</string>
+    <string name="file_action_empty_trash">清空垃圾桶</string>
+    <string name="file_action_remove_from_favorites">從我的最愛中移除</string>
     <string name="file_action_restore_from_trash">從垃圾桶中還原</string>
     <string name="file_action_share">分享</string>
+    <string name="file_action_use_as">設定為</string>
     <string name="file_action_undo_action">復原</string>
     <string name="pick_a_photo">選擇相片</string>
     <string name="pick_a_video">選擇影片</string>
@@ -23,6 +33,7 @@
     <string name="picker_done">完成</string>
     <string name="set_wallpaper_home_screen">主畫面</string>
     <string name="set_wallpaper_both">主畫面和鎖定畫面</string>
+    <string name="warning_bin_time_period">檔案將會在 30 天後永久刪除。</string>
     <string name="motion_photo_show_video">顯示影片</string>
     <string name="motion_photo_show_photo">顯示相片</string>
     <string name="title_activity_settings">設定</string>
