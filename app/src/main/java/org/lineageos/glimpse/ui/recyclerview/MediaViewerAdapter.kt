@@ -23,7 +23,7 @@ import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.launch
 import org.lineageos.glimpse.R
 import org.lineageos.glimpse.ext.fade
-import org.lineageos.glimpse.ext.load
+import org.lineageos.glimpse.ext.loadMedia
 import org.lineageos.glimpse.models.Media
 import org.lineageos.glimpse.models.MediaType
 import org.lineageos.glimpse.models.MotionPhoto
@@ -174,7 +174,7 @@ class MediaViewerAdapter(
         fun bind(media: Media) {
             this.media = media
 
-            imageView.load(media.uri)
+            imageView.loadMedia(media)
         }
 
         fun onViewAttachedToWindow() {

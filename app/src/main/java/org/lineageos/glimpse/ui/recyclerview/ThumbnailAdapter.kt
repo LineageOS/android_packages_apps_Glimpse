@@ -25,7 +25,7 @@ import androidx.recyclerview.widget.ListAdapter
 import androidx.recyclerview.widget.RecyclerView
 import com.bumptech.glide.request.RequestOptions
 import org.lineageos.glimpse.R
-import org.lineageos.glimpse.ext.load
+import org.lineageos.glimpse.ext.loadMedia
 import org.lineageos.glimpse.models.Media
 import org.lineageos.glimpse.models.MediaType
 import org.lineageos.glimpse.models.Thumbnail
@@ -159,8 +159,8 @@ class ThumbnailAdapter : ListAdapter<AlbumViewModel.AlbumContent, RecyclerView.V
                 onItemSelected(media)
             }
 
-            thumbnailImageView.load(
-                media.uri,
+            thumbnailImageView.loadMedia(
+                media,
                 options = RequestOptions()
                     .override(
                         Thumbnail.MAX_THUMBNAIL_SIZE,
