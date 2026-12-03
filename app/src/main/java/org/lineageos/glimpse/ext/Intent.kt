@@ -39,7 +39,7 @@ fun buildShareIntent(vararg medias: Media) = Intent().apply {
 fun buildEditIntent(media: Media) = Intent().apply {
     action = Intent.ACTION_EDIT
     setDataAndType(media.uri, media.mimeType)
-    flags = Intent.FLAG_GRANT_READ_URI_PERMISSION
+    flags = Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION
 }
 
 fun buildUseAsIntent(media: Media) = Intent().apply {
