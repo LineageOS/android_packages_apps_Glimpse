@@ -56,6 +56,11 @@ data class Thumbnail(
 
     companion object CREATOR : Parcelable.Creator<Thumbnail> {
         /**
+         * Minimum thumbnail size, useful for narrow screens.
+         */
+        val MIN_THUMBNAIL_SIZE = 84.px
+
+        /**
          * Maximum thumbnail size, useful for high density screens.
          */
         val MAX_THUMBNAIL_SIZE = 128.px

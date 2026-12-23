@@ -12,8 +12,8 @@ import org.lineageos.glimpse.models.Thumbnail
 /**
  * GridLayoutManager that uses a proper span count based on the display orientation and DPI.
  * @param context Context.
- * @param targetSpanCount Target span count, also minimum if there's not enough space,
- * thumbnails will be resized accordingly.
+ * @param targetSpanCount Target span count on normal screens. Fewer columns are used if
+ * thumbnails would be too small, more if they would be too big.
  * @param thumbnailPaddingPx Padding applied to thumbnails.
  */
 open class DisplayAwareGridLayoutManager(
@@ -49,10 +49,11 @@ open class DisplayAwareGridLayoutManager(
                 Orientation.VERTICAL -> availableWidth
             }
 
-            val thumbnailSize =
-                (columnsSpace / targetSpanCount).coerceAtMost(Thumbnail.MAX_THUMBNAIL_SIZE)
+            val thumbnailSize = (columnsSpace / targetSpanCount).coerceIn(
+                Thumbnail.MIN_THUMBNAIL_SIZE, Thumbnail.MAX_THUMBNAIL_SIZE
+            )
 
-            return (availableWidth / thumbnailSize).coerceAtLeast(targetSpanCount)
+            return (availableWidth / thumbnailSize).coerceAtLeast(1)
         }
     }
 }
